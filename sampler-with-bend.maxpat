@@ -9,8 +9,28 @@
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 34.0, 77.0, 1468.0, 753.0 ],
+        "rect": [ 134.0, 134.0, 1468.0, 753.0 ],
         "boxes": [
+            {
+                "box": {
+                    "id": "obj-53",
+                    "maxclass": "newobj",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 377.41860580444336, 569.0, 56.0, 22.0 ],
+                    "text": "s~ verb-r"
+                }
+            },
+            {
+                "box": {
+                    "id": "obj-51",
+                    "maxclass": "newobj",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 303.0, 569.0, 55.0, 22.0 ],
+                    "text": "s~ verb-l"
+                }
+            },
             {
                 "box": {
                     "id": "obj-27",
@@ -258,26 +278,6 @@
             },
             {
                 "box": {
-                    "id": "obj-8",
-                    "maxclass": "newobj",
-                    "numinlets": 1,
-                    "numoutlets": 0,
-                    "patching_rect": [ 377.41860580444336, 554.2635744810104, 70.0, 22.0 ],
-                    "text": "s~ master-r"
-                }
-            },
-            {
-                "box": {
-                    "id": "obj-7",
-                    "maxclass": "newobj",
-                    "numinlets": 1,
-                    "numoutlets": 0,
-                    "patching_rect": [ 303.0, 554.2635744810104, 68.0, 22.0 ],
-                    "text": "s~ master-l"
-                }
-            },
-            {
-                "box": {
                     "id": "obj-1",
                     "maxclass": "newobj",
                     "numinlets": 1,
@@ -375,7 +375,7 @@
             },
             {
                 "patchline": {
-                    "destination": [ "obj-7", 0 ],
+                    "destination": [ "obj-51", 0 ],
                     "source": [ "obj-36", 0 ]
                 }
             },
@@ -395,7 +395,7 @@
             },
             {
                 "patchline": {
-                    "destination": [ "obj-8", 0 ],
+                    "destination": [ "obj-53", 0 ],
                     "source": [ "obj-38", 0 ]
                 }
             },
