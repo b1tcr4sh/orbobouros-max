@@ -24,6 +24,8 @@ Required performance tech:
 ## Motion Controller (Orb)
 Developed by me based on my [wearable motion controller](https://github.com/b1tcr4sh/wearable-motion-controller) project. It's built into the shell of a hanging work lamp from Home Depot :3
 
+Have some super crunchy, out-of-focus photos from my flip phone:
+
 ![orb-front-off](./images/orb-front-off.jpg)
 ![orb-front-on](./images/orb-front-on.jpg)
 ![orb-side-back](./images/orb-side-back.jpg)
