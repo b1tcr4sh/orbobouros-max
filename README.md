@@ -1,4 +1,4 @@
-# Macchina Fantasma
+# Machinations
 
 Theatrical intermedia performance composed and performed for UNT's Electronics Ensemble during the Fall 2026 semester. 
 
