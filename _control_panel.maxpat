@@ -8908,8 +8908,7 @@
                             "modernui": 1
                         },
                         "classnamespace": "box",
-                        "rect": [ 34.0, 77.0, 1468.0, 753.0 ],
-                        "visible": 1,
+                        "rect": [ 134.0, 134.0, 1468.0, 753.0 ],
                         "boxes": [
                             {
                                 "box": {
@@ -12263,8 +12262,7 @@
                             "modernui": 1
                         },
                         "classnamespace": "box",
-                        "rect": [ 134.0, 134.0, 1468.0, 753.0 ],
-                        "visible": 1,
+                        "rect": [ 34.0, 77.0, 1468.0, 753.0 ],
                         "boxes": [
                             {
                                 "box": {
@@ -16871,8 +16869,7 @@
                                             "modernui": 1
                                         },
                                         "classnamespace": "box",
-                                        "rect": [ 34.0, 77.0, 1468.0, 753.0 ],
-                                        "visible": 1,
+                                        "rect": [ 134.0, 134.0, 1468.0, 753.0 ],
                                         "boxes": [
                                             {
                                                 "box": {
@@ -21037,7 +21034,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 20.0, 15.0, 140.37508380413055, 34.0 ],
+                    "patching_rect": [ 22.554678916931152, 17.5, 140.37508380413055, 34.0 ],
                     "presentation": 1,
                     "presentation_rect": [ 20.0, 15.0, 140.37508380413055, 34.0 ],
                     "text": "ORB"
